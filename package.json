@@ -10,11 +10,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/banming-519/koishi-plugin-join-human-verify.git"
+    "url": "https://github.com/mingmoe/koishi-plugin-join-human-verify.git"
   },
-  "homepage": "https://github.com/banming-519/koishi-plugin-join-human-verify#readme",
+  "homepage": "https://github.com/mingmoe/koishi-plugin-join-human-verify#readme",
   "bugs": {
-    "url": "https://github.com/banming-519/koishi-plugin-join-human-verify/issues"
+    "url": "https://github.com/mingmoe/koishi-plugin-join-human-verify/issues"
   },
   "scripts": {
     "build": "tsc -p tsconfig.json && esbuild src/index.ts --bundle --platform=node --format=cjs --external:koishi --outfile=lib/index.js",
