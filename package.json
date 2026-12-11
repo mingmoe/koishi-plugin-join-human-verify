@@ -5,17 +5,31 @@
   "main": "lib/index.js",
   "typings": "lib/index.d.ts",
   "files": [
-    "lib",
-    "dist"
+    "lib"
   ],
   "license": "MIT",
-  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/banming-519/koishi-plugin-join-human-verify.git"
+  },
+  "homepage": "https://github.com/banming-519/koishi-plugin-join-human-verify#readme",
+  "bugs": {
+    "url": "https://github.com/banming-519/koishi-plugin-join-human-verify/issues"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && esbuild src/index.ts --bundle --platform=node --format=cjs --external:koishi --outfile=lib/index.js",
+    "prepare": "npm run build"
+  },
   "keywords": [
     "chatbot",
     "koishi",
     "plugin"
   ],
-  "devDependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.7.5",
+    "esbuild": "^0.23.1",
+    "typescript": "^5.6.2"
+  },
   "peerDependencies": {
     "koishi": "^4.18.7"
   }
